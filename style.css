@@ -1,0 +1,21 @@
+
+body {
+	font-family: 'Poppins', sans-serif;
+	scroll-behavior: smooth;
+	background-color: #881525;
+}
+
+
+.project-card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.hero-gradient {
+	background-color: #881525;
+}
+
+.section-divider {
+	height: 100px;
+	background: linear-gradient(to bottom, #fff, rgba(248, 250, 252, 0.8));
+}

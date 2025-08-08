@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Maria Laura Alves - Técnica em Informática</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-gray-800">
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                    <a href="#" class="text-xl font-bold text-purple-800 flex items-center gap-2">
+                        <img src="eu.jpg" alt="Foto de perfil de Maria Laura" style="width:32px; height:32px; object-fit:cover; border-radius:50%; border:2px solid #881525;" />
+                        <span style="color:#881525">Maria Laura Alves</span>
+                    </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#inicio" >Início</a>
+                    <a href="#sobre" >Sobre</a>
+                    <a href="#projetos" >Projetos</a>
+                    <a href="#contato" >Contato</a>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-button">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="md:hidden hidden mt-4" id="mobile-menu">
+                <a href="#inicio" >Início</a>
+                <a href="#sobre" >Sobre</a>
+                <a href="#projetos" >Projetos</a>
+                <a href="#contato" >Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero-gradient text-white py-20 md:py-32">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 flex justify-center md:justify-start mb-10 md:mb-0">
+                <div class="rounded-full overflow-hidden border-4 border-white shadow-xl w-48 h-48 md:w-64 md:h-64">
+                    <img src="eu.jpg" 
+                         class="w-full h-full object-cover">
+                </div>
+            </div>
+            <div class="md:w-1/2 text-center md:text-left">
+                <h1 class="text-3xl md:text-5xl font-bold mb-4">Olá, eu sou Maria Laura Alves Silva</h1>
+                <p class="text-xl md:text-2xl mb-6">Estudante do terceiro ano do ensino médio técnico em Informática no Instituto Federal de Mato Grosso</p>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#projetos" class="bg-white px-6 py-3 rounded-lg font-medium" style="color:#881525; transition:background .3s, color .3s;" onmouseover="this.style.background='#f3d2d7'" onmouseout="this.style.background='white'">Meus Projetos</a>
+                    <a href="#contato" class="border-2 border-white px-6 py-3 rounded-lg font-medium" style="transition:background .3s, color .3s; color:#881525; border-color:#881525;" onmouseover="this.style.background='white';this.style.color='#881525'" onmouseout="this.style.background='transparent';this.style.color='#881525'">Contato</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12" style="color:#881525;">Sobre Mim</h2>
+            <div class="max-w-4xl mx-auto flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <h3 class="text-2xl font-semibold mb-4" style="color:#881525;">Minha Formação</h3>
+                    <p class="text-gray-600 mb-6">
+                        Atualmente estou cursando o terceiro ano do ensino médio integrado ao técnico em Informática no Instituto Federal de Mato Grosso (IFMT). Essa formação me proporciona conhecimentos tanto na área acadêmica regular quanto na profissionalizante de tecnologia.
+                    </p>
+                    <p class="text-gray-600">
+                        Além do curso técnico, busco constantemente me atualizar através de cursos online em plataformas como Alura e Udemy, focando principalmente em desenvolvimento web e programação.
+                    </p>
+                </div>
+                <div class="md:w-1/2 md:pl-8">
+                    <h3 class="text-2xl font-semibold mb-4" style="color:#881525;">Áreas de Interesse</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <span style="color:#881525; margin-right:0.5rem;">•</span>
+                            <span class="text-gray-600">Desenvolvimento Front-end (HTML, CSS, JavaScript)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span style="color:#b63a4a; margin-right:0.5rem;">•</span>
+                            <span class="text-gray-600">Banco de Dados e Sistemas de Informação</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span style="color:#b63a4a; margin-right:0.5rem;">•</span>
+                            <span class="text-gray-600">UI/UX Design</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span style="color:#b63a4a; margin-right:0.5rem;">•</span>
+                            <span class="text-gray-600">Programação em Python e Java</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span style="color:#b63a4a; margin-right:0.5rem;">•</span>
+                            <span class="text-gray-600">Tecnologias Educacionais</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <section id="projetos" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12" style="color:#881525;">Meus Projetos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <div class="project-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300">
+                    <div class="project-image h-48 overflow-hidden">
+                        <img src="https://placehold.co/600x400/e9d5ff/6b46c1?text=Sistema+de+Gestão" 
+                             alt="Interface de um sistema de gestão escolar mostrando dashboard com gráficos de desempenho e lista de alunos"
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2" style="color:#881525;">Sistema de Gestão Escolar</h3>
+                        <p class="text-gray-600 mb-4">
+                            Desenvolvimento de um sistema web para gestão acadêmica com módulos para administração escolar, controle de frequência e desempenho dos alunos, utilizando Python, Django e MySQL.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span style="background:#f3d2d7; color:#881525; font-size:0.75rem; padding:0.25rem 0.75rem; border-radius:999px;">Python</span>
+                            <span style="background:#f3d2d7; color:#881525; font-size:0.75rem; padding:0.25rem 0.75rem; border-radius:999px;">Django</span>
+                            <span style="background:#f3d2d7; color:#881525; font-size:0.75rem; padding:0.25rem 0.75rem; border-radius:999px;">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300">
+                    <div class="project-image h-48 overflow-hidden">
+                        <img src="https://placehold.co/600x400/d6bcfa/6b46c1?text=App+Mobile" 
+                             alt="Mockup de aplicativo mobile mostrando interface limpa com lista de tarefas e calendário integrado"
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2" style="color:#881525;">Organizador de Estudos</h3>
+                        <p class="text-gray-600 mb-4">
+                            Aplicativo mobile para ajudar estudantes a organizar suas rotinas de estudo com cronograma inteligente, lembretes e dicas de produtividade. Desenvolvido com React Native e integração com Google Calendar.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span style="background:#f3d2d7; color:#881525; font-size:0.75rem; padding:0.25rem 0.75rem; border-radius:999px;">React Native</span>
+                            <span style="background:#f3d2d7; color:#881525; font-size:0.75rem; padding:0.25rem 0.75rem; border-radius:999px;">Firebase</span>
+                            <span style="background:#f3d2d7; color:#881525; font-size:0.75rem; padding:0.25rem 0.75rem; border-radius:999px;">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-20" style="background:#f3d2d7;">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-3xl font-bold text-center mb-12" style="color:#881525;">Entre em Contato</h2>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden p-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4" style="color:#881525;">Informações de Contato</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div style="background:#f3d2d7; padding:0.75rem; border-radius:999px; margin-right:1rem;">
+                                    <i class="fas fa-envelope" style="color:#881525;"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-500">Email</p>
+                                    <a href="mailto:alves73janaina@gmail.com" style="color:#881525; text-decoration:underline;">alves73janaina@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div style="background:#f3d2d7; padding:0.75rem; border-radius:999px; margin-right:1rem;">
+                                    <i class="fas fa-map-marker-alt" style="color:#881525;"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-500">Localização</p>
+                                    <p class="text-gray-700">Mato Grosso, Brasil</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4" style="color:#881525;">Redes Sociais</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" style="background:#f3d2d7; transition:background .3s; padding:0.75rem; border-radius:999px;" onmouseover="this.style.background='#e5a3b0'" onmouseout="this.style.background='#f3d2d7'">
+                                <i class="fab fa-linkedin-in" style="color:#881525; font-size:1.125rem;"></i>
+                            </a>
+                            <a href="#" style="background:#f3d2d7; transition:background .3s; padding:0.75rem; border-radius:999px;" onmouseover="this.style.background='#e5a3b0'" onmouseout="this.style.background='#f3d2d7'">
+                                <i class="fab fa-github" style="color:#881525; font-size:1.125rem;"></i>
+                            </a>
+                            <a href="#" style="background:#f3d2d7; transition:background .3s; padding:0.75rem; border-radius:999px;" onmouseover="this.style.background='#e5a3b0'" onmouseout="this.style.background='#f3d2d7'">
+                                <i class="fab fa-instagram" style="color:#881525; font-size:1.125rem;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background:#881525; color:#fff; padding-top:2rem; padding-bottom:2rem;">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <p>&copy; <span id="current-year"></span> Maria Laura Alves Silva. Todos os direitos reservados.</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#inicio" style="color:#fff; transition:color .3s;" onmouseover="this.style.color='#f3d2d7'" onmouseout="this.style.color='#fff'">Início</a>
+                    <a href="#sobre" style="color:#fff; transition:color .3s;" onmouseover="this.style.color='#f3d2d7'" onmouseout="this.style.color='#fff'">Sobre</a>
+                    <a href="#projetos" style="color:#fff; transition:color .3s;" onmouseover="this.style.color='#f3d2d7'" onmouseout="this.style.color='#fff'">Projetos</a>
+                    <a href="#contato" style="color:#fff; transition:color .3s;" onmouseover="this.style.color='#f3d2d7'" onmouseout="this.style.color='#fff'">Contato</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                
+                const mobileMenu = document.getElementById('mobile-menu');
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
